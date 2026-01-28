@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+    <header>
+        <h1>Student Registration Form</h1>
+    </header>
+
+    <main>
+        <form action="" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <!-- Firstname -->
+                 <div>
+                    <label for="firstname">First Name</label>
+                    <input
+                        type="text"
+                        id="firstname"
+                        name="firstname"
+                        placeholder="enter your first name.."
+                        required
+                    />
+                 </div>
+
+                 <br>
+                 <!-- Middlename -->
+                 <div>
+                    <label for="middlename">Middle Name</label>
+                    <input
+                        type="text"
+                        id="middlename"
+                        name="middlename"
+                        placeholder="enter your middle name.."
+                    />
+                 </div>
+
+                 <br>
+                 <!-- Lastname -->
+                 <div>
+                    <label for="lastname">Last Name</label>
+                    <input
+                        type="text"
+                        id="lastname"
+                        name="lastname"
+                        placeholder="enter your last name.."
+                        required
+                    />
+                 </div>  
+
+                 <br>
+                 <!-- Email -->
+                 <div>
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="e.g. juandelacruz@gmail.com..."
+                        required
+                    />
+                 </div>
+            </fieldset>
+            <br>
+            <!-- Course Detail -->
+             <fieldset>
+                <legend>Course Details</legend>
+
+                <!-- Select Course -->
+              <div>
+                <label for="course">Select Course</label>
+                <select id="course" name="course" required>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                </select>
+              </div>
+              <br>
+              <!-- Mode of Learning -->
+               <div>
+                <label>Mode of Learning</label>
+                <input
+                    type="radio"
+                    id="online"
+                    name="mode-of-learning"
+                    value="online" />
+                <label for="online">online</label>
+                    
+                <input
+                    type="radio"
+                    id="face-to-face"
+                    name="mode-of-learning"
+                    value="face-to-face" />
+                <label for="face-to-face">face-to-face</label>
+               </div>
+               <br>
+               <!-- Button -->
+                <div>
+                    <input type="reset">
+                    <button type="submit">Register</button>
+                    <button onclick="history.back()">Cancel</button>
+                </div>
+             </fieldset>
+        </form>
+    </main>
+    <br>
+    <footer>
+        &copy; KaryleLibrero 2026
+    </footer>
+</body>
+</html>
